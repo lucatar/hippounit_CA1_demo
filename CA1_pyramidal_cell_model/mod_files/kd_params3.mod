@@ -16,7 +16,7 @@ ENDCOMMENT
 NEURON {
   SUFFIX kd_params3
   USEION k READ ek WRITE ik
-  RANGE gkd, g, ainfi, binfi, theta_a, theta_b, sigma_a, sigma_b, tau_a, tau_b, ik, b_kt, ik_kd
+  RANGE gkd, g, theta_a, theta_b, sigma_a, sigma_b, tau_a, ik, b_kt, ik_kd
 }
 
 UNITS {
